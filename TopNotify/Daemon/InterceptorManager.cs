@@ -172,6 +172,17 @@ namespace TopNotify.Daemon
                     catch { }
                 }
             }
+            else if (args.ChangeKind == UserNotificationChangedKind.Removed)
+            {
+                foreach (Interceptor i in Interceptors)
+                {
+                    try
+                    {
+                        i.OnNotificationRemoved(args.UserNotificationId);
+                    }
+                    catch { }
+                }
+            }
 
             Update();
         }

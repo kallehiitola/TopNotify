@@ -37,6 +37,14 @@ namespace TopNotify.Daemon
         }
 
         /// <summary>
+        /// Called When A Notification Is Removed (clicked or dismissed)
+        /// </summary>
+        public virtual void OnNotificationRemoved(uint notificationId)
+        {
+
+        }
+
+        /// <summary>
         /// Run Often Just To Rediscover Windows/Configs And Such
         /// </summary>
         public virtual void Reflow() { }
